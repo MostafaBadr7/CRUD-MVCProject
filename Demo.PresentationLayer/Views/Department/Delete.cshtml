@@ -1,0 +1,31 @@
+﻿@model Demo.DataAccessLayer.Models.Department
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h1 class="text-danger">Delete item</h1>
+<br />
+<br />
+
+<form class="" asp-action="Delete" method="post" >
+    <div class="form-group">
+        <label for="code" class="col-form-label">Code</label>
+        <input asp-for="Code" class="form-control" readonly />
+    </div>
+    <div class="form-group  ">
+        <label for="Name" class="col-form-label">Name</label>
+        <input asp-for="Name"  class="form-control" readonly />
+    </div>
+    <div class="form-group">
+        <label for="Description" class="col-form-label">Description</label>
+        <input asp-for="Description"  class="form-control" readonly />
+    </div>
+
+   
+
+    <br />
+    <br />
+    <input type="submit" class="btn btn-danger" value="Delete" />
+    <a class="btn btn-light" asp-action="Index">Back To List</a>
+</form>
+
